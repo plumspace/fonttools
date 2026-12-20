@@ -57,7 +57,7 @@ The first table for each interpreter shows milliseconds per complete pass. The s
 Use Git and CPython 3.11 or newer. The script imports FontTools from three local checkouts. It needs no extra Python packages. Download [Noto CJK VarCo v0.005](https://github.com/notofonts/noto-cjk-varco/releases/tag/v0.005) as the original ZIP. The script checks its SHA-256 before reading the four VARC test fonts in memory.
 
 ```sh
-git clone --single-branch --branch codex/varc-benchmark https://github.com/dlwnst/fonttools.git varc-lab
+git clone --single-branch --branch codex/varc-benchmark https://github.com/plumspace/fonttools.git varc-lab
 cd varc-lab
 git worktree add --detach ../varc-base 1e57758f2a586a0457dfaaedabd3a9cd9fec66be
 git worktree add --detach ../varc-index e1543a4946f62edfc689fa3f8ce0bb23dd76c76a
