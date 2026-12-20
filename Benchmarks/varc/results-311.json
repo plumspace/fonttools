@@ -1,0 +1,716 @@
+{
+  "python": "CPython 3.11.9",
+  "platform": [
+    "Windows",
+    "10",
+    "AMD64"
+  ],
+  "archive_sha256": "50ed59ea2ca12a2e8cf46dae6b762a0967cbb3ab7d85c77279dccbc8e9b9163f",
+  "commits": {
+    "base": "1e57758f2a586a0457dfaaedabd3a9cd9fec66be",
+    "index": "e1543a4946f62edfc689fa3f8ce0bb23dd76c76a",
+    "both": "54a2b879871ce7dec05ec49d192d147f18254841"
+  },
+  "samples_ns_per_pass": [
+    {
+      "base": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 49879.0,
+          "last": 50130.0,
+          "pair": 59474.0,
+          "widths": 5392670.0,
+          "draw": 119106200.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 29226.0,
+          "last": 36386.0,
+          "pair": 40853.0,
+          "widths": 4140500.0,
+          "draw": 149023450.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 42254.0,
+          "last": 38765.0,
+          "pair": 37744.0,
+          "widths": 4943640.0,
+          "draw": 145073400.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 34396.0,
+          "last": 44437.0,
+          "pair": 38517.0,
+          "widths": 4787490.0,
+          "draw": 170793150.0
+        }
+      },
+      "index": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 96007.0,
+          "last": 115065.0,
+          "pair": 95420.0,
+          "widths": 355650.0,
+          "draw": 102956850.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 96792.0,
+          "last": 94434.0,
+          "pair": 99052.0,
+          "widths": 369230.0,
+          "draw": 116045200.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 98282.0,
+          "last": 96917.0,
+          "pair": 97805.0,
+          "widths": 353880.0,
+          "draw": 119169300.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 100088.0,
+          "last": 96638.0,
+          "pair": 96208.0,
+          "widths": 357120.0,
+          "draw": 141663150.0
+        }
+      },
+      "both": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 30790.0,
+          "last": 36602.0,
+          "pair": 95228.0,
+          "widths": 374080.0,
+          "draw": 76249850.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 28786.0,
+          "last": 37296.0,
+          "pair": 96955.0,
+          "widths": 366480.0,
+          "draw": 90302600.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 28557.0,
+          "last": 37687.0,
+          "pair": 98042.0,
+          "widths": 374810.0,
+          "draw": 87661950.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 43124.0,
+          "last": 38459.0,
+          "pair": 137952.0,
+          "widths": 447270.0,
+          "draw": 122777400.0
+        }
+      }
+    },
+    {
+      "base": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 30221.0,
+          "last": 35343.0,
+          "pair": 36187.0,
+          "widths": 4074130.0,
+          "draw": 111708650.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 29867.0,
+          "last": 46171.0,
+          "pair": 36514.0,
+          "widths": 4158160.0,
+          "draw": 168830500.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 37560.0,
+          "last": 36981.0,
+          "pair": 38130.0,
+          "widths": 4514040.0,
+          "draw": 129148400.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 29673.0,
+          "last": 36931.0,
+          "pair": 38108.0,
+          "widths": 4329810.0,
+          "draw": 146414050.0
+        }
+      },
+      "both": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 49581.0,
+          "last": 47194.0,
+          "pair": 122137.0,
+          "widths": 563580.0,
+          "draw": 114922750.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 30763.0,
+          "last": 38849.0,
+          "pair": 108054.0,
+          "widths": 365010.0,
+          "draw": 103961900.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 30755.0,
+          "last": 41081.0,
+          "pair": 97629.0,
+          "widths": 368490.0,
+          "draw": 104029650.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 31102.0,
+          "last": 39233.0,
+          "pair": 99288.0,
+          "widths": 367120.0,
+          "draw": 124335300.0
+        }
+      },
+      "index": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 99729.0,
+          "last": 102744.0,
+          "pair": 95505.0,
+          "widths": 547940.0,
+          "draw": 101591550.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 95689.0,
+          "last": 94791.0,
+          "pair": 96746.0,
+          "widths": 350060.0,
+          "draw": 116641150.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 99966.0,
+          "last": 95289.0,
+          "pair": 97058.0,
+          "widths": 373960.0,
+          "draw": 120215100.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 98008.0,
+          "last": 95230.0,
+          "pair": 95429.0,
+          "widths": 346630.0,
+          "draw": 137357550.0
+        }
+      }
+    },
+    {
+      "index": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 105594.0,
+          "last": 104215.0,
+          "pair": 105918.0,
+          "widths": 583500.0,
+          "draw": 103090950.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 97636.0,
+          "last": 95434.0,
+          "pair": 98348.0,
+          "widths": 513140.0,
+          "draw": 122836550.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 124327.0,
+          "last": 104341.0,
+          "pair": 98598.0,
+          "widths": 365550.0,
+          "draw": 119895900.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 98300.0,
+          "last": 96393.0,
+          "pair": 96091.0,
+          "widths": 354470.0,
+          "draw": 136843850.0
+        }
+      },
+      "base": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 29245.0,
+          "last": 35181.0,
+          "pair": 35185.0,
+          "widths": 4083930.0,
+          "draw": 111700100.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 35134.0,
+          "last": 34851.0,
+          "pair": 35679.0,
+          "widths": 4159310.0,
+          "draw": 126661550.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 29234.0,
+          "last": 39355.0,
+          "pair": 36949.0,
+          "widths": 4254080.0,
+          "draw": 127726050.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 28699.0,
+          "last": 36513.0,
+          "pair": 37198.0,
+          "widths": 4357870.0,
+          "draw": 145948750.0
+        }
+      },
+      "both": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 46306.0,
+          "last": 57201.0,
+          "pair": 147227.0,
+          "widths": 556420.0,
+          "draw": 94904900.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 30467.0,
+          "last": 38394.0,
+          "pair": 97129.0,
+          "widths": 372100.0,
+          "draw": 91217450.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 29504.0,
+          "last": 38066.0,
+          "pair": 96013.0,
+          "widths": 378260.0,
+          "draw": 88431700.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 30516.0,
+          "last": 39407.0,
+          "pair": 97969.0,
+          "widths": 351330.0,
+          "draw": 108186400.0
+        }
+      }
+    },
+    {
+      "index": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 122548.0,
+          "last": 95170.0,
+          "pair": 96797.0,
+          "widths": 350320.0,
+          "draw": 104234650.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 96677.0,
+          "last": 94819.0,
+          "pair": 101185.0,
+          "widths": 344550.0,
+          "draw": 116563400.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 96576.0,
+          "last": 97160.0,
+          "pair": 96773.0,
+          "widths": 362700.0,
+          "draw": 120493300.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 97116.0,
+          "last": 95833.0,
+          "pair": 102179.0,
+          "widths": 345120.0,
+          "draw": 144539700.0
+        }
+      },
+      "both": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 27044.0,
+          "last": 35422.0,
+          "pair": 95789.0,
+          "widths": 364270.0,
+          "draw": 78373650.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 31446.0,
+          "last": 37227.0,
+          "pair": 94741.0,
+          "widths": 367890.0,
+          "draw": 101242000.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 29828.0,
+          "last": 39458.0,
+          "pair": 97887.0,
+          "widths": 374640.0,
+          "draw": 88353950.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 31647.0,
+          "last": 41574.0,
+          "pair": 102124.0,
+          "widths": 350160.0,
+          "draw": 106281050.0
+        }
+      },
+      "base": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 29000.0,
+          "last": 35479.0,
+          "pair": 34828.0,
+          "widths": 4112300.0,
+          "draw": 112594000.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 29328.0,
+          "last": 34943.0,
+          "pair": 35519.0,
+          "widths": 4174680.0,
+          "draw": 125393700.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 29286.0,
+          "last": 36071.0,
+          "pair": 36580.0,
+          "widths": 4372170.0,
+          "draw": 126928800.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 29501.0,
+          "last": 36024.0,
+          "pair": 35514.0,
+          "widths": 4218850.0,
+          "draw": 145966400.0
+        }
+      }
+    },
+    {
+      "both": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 29473.0,
+          "last": 37002.0,
+          "pair": 99482.0,
+          "widths": 372040.0,
+          "draw": 77464950.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 30573.0,
+          "last": 37027.0,
+          "pair": 145729.0,
+          "widths": 627500.0,
+          "draw": 116607250.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 30100.0,
+          "last": 43082.0,
+          "pair": 97071.0,
+          "widths": 373760.0,
+          "draw": 88152250.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 32757.0,
+          "last": 38201.0,
+          "pair": 103508.0,
+          "widths": 360810.0,
+          "draw": 104807600.0
+        }
+      },
+      "base": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 30221.0,
+          "last": 34813.0,
+          "pair": 35490.0,
+          "widths": 4086330.0,
+          "draw": 111724850.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 29982.0,
+          "last": 35262.0,
+          "pair": 36604.0,
+          "widths": 4409850.0,
+          "draw": 132131250.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 29428.0,
+          "last": 35662.0,
+          "pair": 36783.0,
+          "widths": 4902330.0,
+          "draw": 148982450.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 29519.0,
+          "last": 36217.0,
+          "pair": 36249.0,
+          "widths": 4228270.0,
+          "draw": 148922300.0
+        }
+      },
+      "index": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 102656.0,
+          "last": 100367.0,
+          "pair": 100401.0,
+          "widths": 434880.0,
+          "draw": 102615700.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 103669.0,
+          "last": 101925.0,
+          "pair": 112511.0,
+          "widths": 395040.0,
+          "draw": 115947800.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 102932.0,
+          "last": 101598.0,
+          "pair": 101251.0,
+          "widths": 368000.0,
+          "draw": 123503450.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 103039.0,
+          "last": 99974.0,
+          "pair": 101928.0,
+          "widths": 348130.0,
+          "draw": 138805300.0
+        }
+      }
+    },
+    {
+      "both": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 29088.0,
+          "last": 45394.0,
+          "pair": 163570.0,
+          "widths": 597310.0,
+          "draw": 82395650.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 30057.0,
+          "last": 38754.0,
+          "pair": 152049.0,
+          "widths": 543470.0,
+          "draw": 94105100.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 37707.0,
+          "last": 38556.0,
+          "pair": 152619.0,
+          "widths": 552850.0,
+          "draw": 98379550.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 31084.0,
+          "last": 38361.0,
+          "pair": 151566.0,
+          "widths": 542390.0,
+          "draw": 110247500.0
+        }
+      },
+      "index": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 95874.0,
+          "last": 93983.0,
+          "pair": 94160.0,
+          "widths": 356780.0,
+          "draw": 101998850.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 97928.0,
+          "last": 92329.0,
+          "pair": 93978.0,
+          "widths": 356270.0,
+          "draw": 115637750.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 96328.0,
+          "last": 95766.0,
+          "pair": 110473.0,
+          "widths": 353060.0,
+          "draw": 119183500.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 94724.0,
+          "last": 107842.0,
+          "pair": 94185.0,
+          "widths": 399120.0,
+          "draw": 138608700.0
+        }
+      },
+      "base": {
+        "ttf-varc/notosanscjksc-varc.ttf": {
+          "first": 28662.0,
+          "last": 35240.0,
+          "pair": 35235.0,
+          "widths": 4124420.0,
+          "draw": 110886150.0
+        },
+        "otf-varc/notosanscjksc-varc.otf": {
+          "first": 29683.0,
+          "last": 35296.0,
+          "pair": 39263.0,
+          "widths": 4274580.0,
+          "draw": 135977450.0
+        },
+        "ttf-varc/notoserifcjkjp-varc.ttf": {
+          "first": 28920.0,
+          "last": 35867.0,
+          "pair": 35742.0,
+          "widths": 4329770.0,
+          "draw": 129995050.0
+        },
+        "otf-varc/notoserifcjkjp-varc.otf": {
+          "first": 28576.0,
+          "last": 38763.0,
+          "pair": 36045.0,
+          "widths": 4595300.0,
+          "draw": 149644950.0
+        }
+      }
+    }
+  ],
+  "checks": {
+    "ttf-varc/notosanscjksc-varc.ttf": {
+      "glyph_instances": 4512,
+      "sha256": "4628c377ae6e0eba64a89f3599bf61bdb88ded9622a043cc3e1eba9e869dc8e5"
+    },
+    "otf-varc/notosanscjksc-varc.otf": {
+      "glyph_instances": 4512,
+      "sha256": "552eb3c156cc8e295614840e068244b283527f1f61538a4129368bd33aa9165a"
+    },
+    "ttf-varc/notoserifcjkjp-varc.ttf": {
+      "glyph_instances": 4532,
+      "sha256": "8012135fc12c0867064b9e7fedec61aed6803e24b6a81a0b7ecd1595b1c5f656"
+    },
+    "otf-varc/notoserifcjkjp-varc.otf": {
+      "glyph_instances": 4532,
+      "sha256": "55db90f3abf183c62a7d25eb07960fd13aab419936d6769f482df023572dd83d"
+    },
+    "ttLib/data/varc-ac00-ac01.ttf": {
+      "glyph_instances": 44,
+      "sha256": "34c2f826e279d677da5a9bd0c86a11e6aa35a56beacae0ba02ef322aa963ead8"
+    },
+    "ttLib/data/varc-ac01-conditional.ttf": {
+      "glyph_instances": 32,
+      "sha256": "cc5c32b7307cb617738be3c503f13cbb5f50039ac421e86ba547e9cfb6796b09"
+    },
+    "ttLib/data/varc-6868.ttf": {
+      "glyph_instances": 40,
+      "sha256": "a40c1cf2db347cbff820b6c1473a608c4ebf4eb7ae5b2595906c47d251ac98ca"
+    },
+    "ttLib/data/varc-static-gvar.ttf": {
+      "glyph_instances": 3,
+      "sha256": "ddf2fd1b59bddb20aed1c261f7e9f88856e442aade7e6f020c2c3cd6e0497dca"
+    },
+    "cffLib/data/varc-short-cff2.otf": {
+      "glyph_instances": 4,
+      "sha256": "52dcd367a2f0f97e16dc9bd9861c86f338421997539e8eeb8d7c7b963d0d28c2"
+    }
+  },
+  "median_ns_per_pass": {
+    "ttf-varc/notosanscjksc-varc.ttf": {
+      "first": {
+        "base": 29733.0,
+        "index": 101192.5,
+        "both": 30131.5
+      },
+      "last": {
+        "base": 35291.5,
+        "index": 101555.5,
+        "both": 41198.0
+      },
+      "pair": {
+        "base": 35362.5,
+        "index": 96151.0,
+        "both": 110809.5
+      },
+      "widths": {
+        "base": 4099315.0,
+        "index": 395830.0,
+        "both": 465250.0
+      },
+      "draw": {
+        "base": 111716750.0,
+        "index": 102786275.0,
+        "both": 80384650.0
+      }
+    },
+    "otf-varc/notosanscjksc-varc.otf": {
+      "first": {
+        "base": 29775.0,
+        "index": 97214.0,
+        "both": 30520.0
+      },
+      "last": {
+        "base": 35279.0,
+        "index": 94805.0,
+        "both": 37845.0
+      },
+      "pair": {
+        "base": 36559.0,
+        "index": 98700.0,
+        "both": 102591.5
+      },
+      "widths": {
+        "base": 4166995.0,
+        "index": 362750.0,
+        "both": 369995.0
+      },
+      "draw": {
+        "base": 134054350.0,
+        "index": 116304300.0,
+        "both": 97673550.0
+      }
+    },
+    "ttf-varc/notoserifcjkjp-varc.ttf": {
+      "first": {
+        "base": 29357.0,
+        "index": 99124.0,
+        "both": 29964.0
+      },
+      "last": {
+        "base": 36526.0,
+        "index": 97038.5,
+        "both": 39007.0
+      },
+      "pair": {
+        "base": 36866.0,
+        "index": 98201.5,
+        "both": 97758.0
+      },
+      "widths": {
+        "base": 4443105.0,
+        "index": 364125.0,
+        "both": 374725.0
+      },
+      "draw": {
+        "base": 129571725.0,
+        "index": 120055500.0,
+        "both": 88392825.0
+      }
+    },
+    "otf-varc/notoserifcjkjp-varc.otf": {
+      "first": {
+        "base": 29510.0,
+        "index": 98154.0,
+        "both": 31374.5
+      },
+      "last": {
+        "base": 36722.0,
+        "index": 96515.5,
+        "both": 38846.0
+      },
+      "pair": {
+        "base": 36723.5,
+        "index": 96149.5,
+        "both": 102816.0
+      },
+      "widths": {
+        "base": 4343840.0,
+        "index": 351300.0,
+        "both": 363965.0
+      },
+      "draw": {
+        "base": 147668175.0,
+        "index": 138707000.0,
+        "both": 109216950.0
+      }
+    }
+  }
+}
