@@ -1,0 +1,4 @@
+1000 cases match fcbf3beb85807e9975aad0629a9fdec0e8ff5e994cc59eb809dc0514c0a0b822
+Shallow dictionary bytes 6576
+Dictionary build, microseconds per iteration [6.723, 6.498, 6.448, 6.395, 6.413, 6.744, 7.923, 6.438, 6.479, 6.436, 6.499]
+Median 6.478600000036749

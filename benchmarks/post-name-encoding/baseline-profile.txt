@@ -1,0 +1,124 @@
+Amiri.ttf 6710 3.0 0
+101.01 431116
+8.71 431116
+8.82 431116
+         23597 function calls (23591 primitive calls) in 0.014 seconds
+
+   Ordered by: internal time
+   List reduced from 146 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      236    0.003    0.000    0.003    0.000 {built-in method builtins.sum}
+        1    0.002    0.002    0.007    0.007 ttFont.py:1157(_getGlyphNamesFromCmap)
+      284    0.001    0.000    0.001    0.000 {built-in method _struct.unpack}
+        1    0.001    0.001    0.001    0.001 ttFont.py:1181(<listcomp>)
+     1622    0.001    0.000    0.001    0.000 ttFont.py:1228(_makeGlyphName)
+       32    0.001    0.000    0.005    0.000 sfnt.py:782(calcChecksum)
+
+
+Lato.ttf 3023 3.0 0
+12.0 656568
+11.64 656568
+11.47 656568
+         25815 function calls (25810 primitive calls) in 0.016 seconds
+
+   Ordered by: internal time
+   List reduced from 140 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      348    0.004    0.000    0.004    0.000 {built-in method builtins.sum}
+      393    0.002    0.000    0.002    0.000 {built-in method _struct.unpack}
+        1    0.002    0.002    0.006    0.006 ttFont.py:1157(_getGlyphNamesFromCmap)
+     2156    0.001    0.000    0.002    0.000 ttFont.py:1228(_makeGlyphName)
+       34    0.001    0.000    0.008    0.000 sfnt.py:782(calcChecksum)
+        1    0.001    0.001    0.002    0.002 _c_m_a_p.py:941(decompile)
+
+
+Math.ttf 5130 2.0 4990
+32.33 1015396
+27.0 1015396
+26.98 1015396
+         70304 function calls (70297 primitive calls) in 0.038 seconds
+
+   Ordered by: internal time
+   List reduced from 128 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.007    0.007    0.009    0.009 _p_o_s_t.py:319(packPStrings)
+      526    0.006    0.000    0.006    0.000 {built-in method builtins.sum}
+        1    0.005    0.005    0.005    0.005 _p_o_s_t.py:177(<listcomp>)
+      565    0.003    0.000    0.003    0.000 {built-in method _struct.unpack}
+        1    0.003    0.003    0.005    0.005 _p_o_s_t.py:288(unpackPStrings)
+        1    0.001    0.001    0.016    0.016 _p_o_s_t.py:171(encode_format_2_0)
+
+
+NotoSans.ttf 4515 2.0 4280
+138.63 2049096
+41.14 2049096
+38.79 2049096
+         65915 function calls (65907 primitive calls) in 0.052 seconds
+
+   Ordered by: internal time
+   List reduced from 130 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     1036    0.014    0.000    0.014    0.000 {built-in method builtins.sum}
+     1081    0.008    0.000    0.008    0.000 {built-in method _struct.unpack}
+        1    0.005    0.005    0.007    0.007 _p_o_s_t.py:319(packPStrings)
+        1    0.004    0.004    0.004    0.004 _p_o_s_t.py:177(<listcomp>)
+       44    0.004    0.000    0.026    0.001 sfnt.py:782(calcChecksum)
+        1    0.002    0.002    0.005    0.005 _p_o_s_t.py:288(unpackPStrings)
+
+
+NotoSansKR.ttf 24964 3.0 0
+182.05 10414588
+175.71 10414588
+197.17 10414588
+         265265 function calls (265229 primitive calls) in 0.251 seconds
+
+   Ordered by: internal time
+   List reduced from 152 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     5126    0.078    0.000    0.078    0.000 {built-in method builtins.sum}
+     5874    0.042    0.000    0.042    0.000 {built-in method _struct.unpack}
+        1    0.030    0.030    0.095    0.095 ttFont.py:1157(_getGlyphNamesFromCmap)
+       48    0.016    0.000    0.136    0.003 sfnt.py:782(calcChecksum)
+    22451    0.014    0.000    0.024    0.000 ttFont.py:1228(_makeGlyphName)
+       99    0.009    0.000    0.009    0.000 {method 'write' of '_io.BytesIO' objects}
+
+
+SignWriting.ttf 38218 2.0 38001
+488.28 7881488
+494.09 7881488
+488.46 7881488
+         476014 function calls (476007 primitive calls) in 0.535 seconds
+
+   Ordered by: internal time
+   List reduced from 130 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.306    0.306    0.331    0.331 _p_o_s_t.py:319(packPStrings)
+     3878    0.050    0.000    0.050    0.000 {built-in method builtins.sum}
+        1    0.036    0.036    0.036    0.036 _p_o_s_t.py:177(<listcomp>)
+     3915    0.026    0.000    0.026    0.000 {built-in method _struct.unpack}
+        1    0.020    0.020    0.041    0.041 _p_o_s_t.py:288(unpackPStrings)
+       36    0.012    0.000    0.088    0.002 sfnt.py:782(calcChecksum)
+
+
+Symbols2.ttf 2976 2.0 2755
+22.52 1233128
+22.34 1233128
+22.63 1233128
+         44269 function calls (44261 primitive calls) in 0.030 seconds
+
+   Ordered by: internal time
+   List reduced from 130 to 6 due to restriction <6>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      632    0.008    0.000    0.008    0.000 {built-in method builtins.sum}
+      673    0.004    0.000    0.004    0.000 {built-in method _struct.unpack}
+        1    0.003    0.003    0.003    0.003 _p_o_s_t.py:177(<listcomp>)
+        1    0.003    0.003    0.004    0.004 _p_o_s_t.py:319(packPStrings)
+       40    0.002    0.000    0.014    0.000 sfnt.py:782(calcChecksum)
+        1    0.001    0.001    0.003    0.003 _p_o_s_t.py:288(unpackPStrings)
